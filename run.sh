@@ -1,0 +1,1 @@
+python train.py --data-dir "./ButterflyClassificationDataset" --save-dir "./results" --epochs 50 --lr-warmup-epochs 4 --lr 1e-3 --min-lr 5e-5 --weight-decay 1e-4 --batch-size 32 --img-size 256 --seed 42
